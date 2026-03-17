@@ -43,14 +43,14 @@ const Navbar = () => {
     <>
       <div className="header">
         <a href="/#" className="navbar-title" data-cursor="disable">
-          RC
+          PK
         </a>
         <a
-          href="mailto:rajeshchittyal21@gmail.com"
+          href="mailto:princekumarsharma8097@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          rajeshchittyal21@gmail.com
+          princekumarsharma8097@gmail.com
         </a>
         <ul>
           <li>

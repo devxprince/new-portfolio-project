@@ -5,34 +5,36 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "Solid Starters",
-    category: "Low-Code Platform",
-    tools: "Angular, Next.js, NestJS, MongoDB",
-    image: "/images/Solidx.png",
+    title: "MediConnect",
+    category: "Multi-Vendor Healthcare Appointment System",
+    tools: "React, Node.js, MongoDB, Stripe, JWT, Nodemailer",
+    image: "/images/mediconnect.webp",
+    description:
+      "Full-stack platform connecting patients with doctors. Features real-time slot booking, automated email notifications, Stripe payments, and JWT-based multi-role authentication.",
   },
   {
-    title: "Radix",
-    category: "E-Commerce",
-    tools: "Angular, Next.js, NestJS, CMS",
-    image: "/images/radix.png",
+    title: "QuickCart",
+    category: "Full-Stack E-Commerce with Admin Dashboard",
+    tools: "React, Node.js, MongoDB, Chart.js, Docker, AWS",
+    image: "/images/quickcart.webp",
+    description:
+      "Scalable e-commerce app with product filtering, shopping cart, and order tracking. Includes Admin Dashboard for inventory management and sales analytics. Deployed on AWS (EC2/S3).",
   },
   {
-    title: "Bond Cancellation",
-    category: "Import-Export Automation",
-    tools: "Angular, Next.js, NestJS, Workflows",
-    image: "/images/bond.png",
+    title: "Student Performance Analytics",
+    category: "ML-Powered Web Application",
+    tools: "Flask, Python, Scikit-learn, Machine Learning",
+    image: "/images/student_analytics.webp",
+    description:
+      "Flask-based web app integrating ML model with user-friendly interface. Enables real-time performance predictions based on student input data.",
   },
   {
-    title: "Sapphire",
-    category: "CRM Platform",
-    tools: "AngularJS, NestJS, PostgreSQL",
-    image: "/images/sapphire.png",
-  },
-  {
-    title: "Mpro",
-    category: "Insurance Platform",
-    tools: "React.js, Node.js, Microservices",
-    image: "/images/Maxlife.png",
+    title: "Spam SMS Classifier",
+    category: "NLP Classification System",
+    tools: "Python, NLP, TF-IDF, Scikit-learn",
+    image: "/images/spam_classifier.webp",
+    description:
+      "NLP-based spam detection system using TF-IDF vectorization. Improved model accuracy through advanced preprocessing and feature engineering techniques.",
   },
 ];
 
@@ -107,6 +109,9 @@ const Work = () => {
                         <h4>{project.title}</h4>
                         <p className="carousel-category">
                           {project.category}
+                        </p>
+                        <p className="carousel-description">
+                          {project.description}
                         </p>
                         <div className="carousel-tools">
                           <span className="tools-label">Tools & Features</span>
